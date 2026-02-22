@@ -1,0 +1,3 @@
+COLUMN TABLE "HanaNameSpace.data::T_TABLE1" (
+    COLUMN NVARCHAR(100)
+)
